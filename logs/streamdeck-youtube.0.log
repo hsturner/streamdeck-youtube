@@ -1,0 +1,12 @@
+2026-06-08T00:04:38.678Z ERROR Process encountered uncaught exception 
+Error: Unable to establish a connection with Stream Deck, missing command line arguments: -port, -pluginUUID, -registerEvent, -info
+    at Connection.getRegistrationParameters (file:///C:/projects/streamdeck-youtube/node_modules/@elgato/streamdeck/dist/plugin/connection.js:125:19)
+    at get registrationParameters (file:///C:/projects/streamdeck-youtube/node_modules/@elgato/streamdeck/dist/plugin/connection.js:35:55)
+    at Connection.connect (file:///C:/projects/streamdeck-youtube/node_modules/@elgato/streamdeck/dist/plugin/connection.js:52:68)
+    at Object.connect (file:///C:/projects/streamdeck-youtube/node_modules/@elgato/streamdeck/dist/plugin/index.js:85:27)
+    at Object.<anonymous> (C:\projects\streamdeck-youtube\index.js:181:22)
+    at Module._compile (node:internal/modules/cjs/loader:1854:14)
+    at Object..js (node:internal/modules/cjs/loader:1985:10)
+    at Module.load (node:internal/modules/cjs/loader:1577:32)
+    at Module._load (node:internal/modules/cjs/loader:1379:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)

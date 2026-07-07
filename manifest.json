@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "Author": "Gemini CLI",
+  "Description": "Control YouTube playback in Chrome and see the video title.",
+  "Name": "YouTube Controller",
+  "Icon": "imgs/plugin-icon",
+  "Category": "YouTube Controller",
+  "CategoryIcon": "imgs/category-icon",
+  "Version": "1.0.0",
+  "SDKVersion": 2,
+  "Software": {
+    "MinimumVersion": "7.1"
+  },
+  "CodePath": "index.js",
+  "CodePathWin": "index.js",
+  "UUID": "com.gemini.youtube",
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Nodejs": {
+    "Version": "24"
+  },
+  "Actions": [
+    {
+      "UUID": "com.gemini.youtube.playpause",
+      "Name": "Play Pause",
+      "Tooltip": "Play/Pause YouTube Video",
+      "Icon": "imgs/action-icon",
+      "States": [
+        {
+          "Image": "imgs/action-icon",
+          "TitleAlignment": "middle",
+          "FontSize": "10"
+        }
+      ]
+    }
+  ]
+}
